@@ -24,3 +24,4 @@ function fizzBuzz(numbers) {
 
 
 console.log(fizzBuzz(15));
+console.log(fizzBuzz([1, 2, 3, 4, 5, 6, 7, 8, 15]));
